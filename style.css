@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+.*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lobster Two", sans-serif ;
+}
+.lobster-two-bold {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+:root{
+  --primary-font:var("Lobster Two", sans-serif)
+}
+.flex-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap-reverse;
+}
+.h2{
+    font-family: var(--primary-font);
+}
+
+.flex-section div{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+
+.flex-section div:nth-child(even){
+    background-color: brown;
+}
+.grid-section{
+    display: grid;
+    grid-template-columns: repeat(3, 250px);
+    gap:20px ;
+    justify-content: center;
+    align-items: center;
+}
+.grid-section div{
+    height: 200px;
+    background-color: blue;
+}
+.grid-section div:nth-child(even){
+    background-color: red;
+}
+
+@media screen and (max-width: 860px){
+    .grid-section{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    body{
+        background-color: black;
+    }
+}
+@media screen and (max-width: 420px){
+    .grid-section{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+    body{
+        background-color: peachpuff;
+    }
+}
